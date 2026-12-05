@@ -16,7 +16,7 @@ O conhecimento que esses gestores usam está, em grande parte, espalhado em víd
 
 Este projeto resolve isso:
 
-1. **Assistimos e transcrevemos 79 vídeos** em português sobre gestão de iFood e delivery: canal oficial iFood para Parceiros, mentores e donos de loja que mostram os números reais.
+1. **Assistimos e transcrevemos 1200 vídeos** em português sobre gestão de iFood e delivery: canal oficial iFood para Parceiros, mentores e donos de loja que mostram os números reais.
 2. **Organizamos tudo numa base de conhecimento**, por tema, com o vídeo e o minuto de onde saiu cada regra. Nada foi inventado.
 3. **Testamos operando uma loja real** pelo Portal do Parceiro e anotamos onde fica cada coisa, o que funciona e as armadilhas.
 4. **Transformamos isso em instruções** para o Claude Code agir como o gestor: diagnosticar, propor, aplicar e medir.
